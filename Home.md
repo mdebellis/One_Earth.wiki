@@ -7,7 +7,10 @@ The OneEarth models define concepts such as bioregions, realms, and biomes.
 In addition they define solutions to climate change. Their solutions are divided up into 3 pillars:
 1. Energy Transition. These include making all technologies more energy efficient and bringing to market renewable sources of energy. The energy transition goal is to provide 100% renewable energy access for all. 
 2. Nature Conservation. Preserving rain forrests and other bioregions that naturally take carbon out of the atmosphere. The goal for nature conservation is to protect, restore, and connect 50% of lands and seas.
-3. Regenerative Agriculture. The goal is to shift to Net-Zero food and fiber systems. 
+3. Regenerative Agriculture. The goal is to shift to Net-Zero food and fiber systems.
+
+## Gruff Examples
+[This file has some examples of visualizations of SPARQL queries in Gruff](https://github.com/mdebellis/One_Earth/wiki/Demonstration-Queries-and-Graphs) 
 
 ## GraphTalker Dialogs
 Currently we've modeled the Bioregions along with longitude and langitude data from OneEarth modeled with geoSPARQL. We created the ontologies using the Protégé ontology editor from Stanford University with some help from ChatGPT. To test and demonstrate what's been developed so far, we loaded all the models into one AllegroGraph repository and used AllegroGraph's GraphTalker to ask questions of the ontology. The following are two examples from these GraphTalker dialogs:
