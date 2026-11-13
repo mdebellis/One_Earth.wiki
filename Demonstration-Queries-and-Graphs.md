@@ -19,3 +19,13 @@ I also enabled a feature in Gruff so you can left click on a node and if it is a
 
 <img width="863" height="886" alt="image" src="https://github.com/user-attachments/assets/0fc0af1c-463e-4790-9b30-6cde2161a621" />
 
+Here is an expansion of the graph above with more nodes:
+
+<img width="1199" height="746" alt="image" src="https://github.com/user-attachments/assets/57adca1d-4992-44cd-af0d-ff4f62625f49" />
+
+One more example of regions and solutions and some important connections between them:
+
+<img width="1124" height="727" alt="image" src="https://github.com/user-attachments/assets/74f27ead-2fba-4f9f-919a-f06452b20eac" />
+
+
+
